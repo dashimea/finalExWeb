@@ -1,0 +1,13 @@
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .contact-list__empty {
+    text-align: center;
+    color: #888;
+    font-weight: bold;
+    font-size: 17px;
+  }
+  
